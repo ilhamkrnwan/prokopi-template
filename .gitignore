@@ -1,0 +1,38 @@
+# ─────────────────────────────────────────────────────────────
+# Strategi: abaikan SEMUA isi WordPress, lalu izinkan HANYA
+# file custom milik proyek Pro Kopi:
+#   - wp-content/themes/prokopi/   (tema custom WordPress)
+#   - .scratch/                    (prototype landing page)
+#   - .agents/, .impeccable/       (konteks & audit desain)
+# ─────────────────────────────────────────────────────────────
+
+# 1. Abaikan semua file dan folder di root
+/*
+
+# 2. Whitelist file & folder proyek di root
+!.gitignore
+!README.md
+!PRODUCT.md
+!GLOSSARY.md
+!.agents/
+!.impeccable/
+.impeccable/*
+!.impeccable/config.json
+!.impeccable/audit/
+!.impeccable/critique/
+!.scratch/
+
+# 3. Tema Custom: prokopi (buka jalur level per level)
+!wp-content/
+wp-content/*
+!wp-content/themes/
+wp-content/themes/*
+!wp-content/themes/prokopi/
+
+# Exclude hal yang tidak perlu di-commit
+**/node_modules/
+**/vendor/
+**/*.log
+**/.DS_Store
+**/Thumbs.db
+**/desktop.ini

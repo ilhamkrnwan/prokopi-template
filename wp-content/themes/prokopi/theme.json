@@ -1,0 +1,50 @@
+{
+  "$schema": "https://schemas.wp.org/wp/7.1/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": { "contentSize": "1060px", "wideSize": "1200px" },
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        { "slug": "espresso", "name": "Espresso", "color": "#380000" },
+        { "slug": "dark-coffee", "name": "Dark Coffee", "color": "#1e0000" },
+        { "slug": "coffee", "name": "Coffee", "color": "#724123" },
+        { "slug": "orange", "name": "Orange", "color": "#f97211" },
+        { "slug": "cream", "name": "Cream", "color": "#f5eeea" },
+        { "slug": "white", "name": "White", "color": "#ffffff" }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        { "slug": "body", "name": "Open Sans", "fontFamily": "Open Sans, sans-serif", "fontFace": [ { "fontFamily": "Open Sans", "fontStyle": "normal", "fontWeight": "300 800", "src": [ "file:./assets/fonts/open-sans.woff2" ] } ] },
+        { "slug": "heading", "name": "Barlow Condensed", "fontFamily": "Barlow Condensed, Arial Narrow, sans-serif", "fontFace": [
+          { "fontFamily": "Barlow Condensed", "fontStyle": "normal", "fontWeight": "700", "src": [ "file:./assets/fonts/barlow-condensed-latin-700-normal.woff2" ] },
+          { "fontFamily": "Barlow Condensed", "fontStyle": "normal", "fontWeight": "800", "src": [ "file:./assets/fonts/barlow-condensed-latin-800-normal.woff2" ] }
+        ] }
+      ]
+    }
+  },
+  "styles": {
+    "color": { "background": "#f5eeea", "text": "#1e0000" },
+    "spacing": { "blockGap": "0" },
+    "typography": { "fontFamily": "var:preset|font-family|body", "fontSize": "16px", "lineHeight": "1.65" },
+    "elements": {
+      "heading": { "typography": { "fontFamily": "var:preset|font-family|heading", "fontWeight": "800", "lineHeight": "1.05" } },
+      "link": { "color": { "text": "var:preset|color|coffee" } },
+      "button": { "color": { "background": "var:preset|color|orange", "text": "var:preset|color|dark-coffee" } }
+    }
+  },
+  "customTemplates": [
+    { "name": "prokopi-guide", "title": "Pro Kopi • Produk dan informasi", "postTypes": ["page"] }
+  ],
+  "templateParts": [
+    { "name": "header", "title": "Header", "area": "header" },
+    { "name": "footer", "title": "Footer", "area": "footer" },
+    { "name": "floating-actions", "title": "Tombol Mengambang", "area": "uncategorized" },
+    { "name": "header-ads", "title": "Navigasi utama Pro Kopi", "area": "header" },
+    { "name": "menu-ads", "title": "Menu mobile Pro Kopi", "area": "navigation-overlay" },
+    { "name": "footer-ads", "title": "Footer beranda ads", "area": "footer" },
+    { "name": "floating-ads", "title": "WhatsApp beranda ads", "area": "uncategorized" }
+  ]
+}

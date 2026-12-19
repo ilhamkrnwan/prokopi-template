@@ -1,0 +1,105 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "open sans",
+        "files": [
+          ".scratch/theme-01-espresso-after-hours/index.html",
+          ".scratch/theme-01-espresso-after-hours/styles.css"
+        ],
+        "createdAt": "2026-12-07T03:58:02.007Z",
+        "reason": "Codex: Open Sans adalah font isi tema WordPress Prokopi dan digunakan lokal untuk konsistensi keterbacaan; headline tetap memakai Barlow Condensed."
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          ".scratch/theme-01-espresso-after-hours/index.html"
+        ],
+        "createdAt": "2026-12-07T03:58:20.822Z",
+        "reason": "Brief proyek mempertahankan palet Prokopi; #f5eeea adalah token Cream pada theme.json WordPress Prokopi. Aturan tidak mendukung pencocokan per warna."
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          ".scratch/theme-01-espresso-after-hours/index.html"
+        ],
+        "createdAt": "2026-12-07T03:58:20.908Z",
+        "reason": "Codex: Chromium 320/390/768/1440 px menunjukkan empat wrapper full-bleed Hero, Cara pakai, Demo, dan FAQ memberi judul minimal 20 px inset horizontal dan minimal 65 px dari atas section. Detektor statis tidak menghitung .wrap dan lapisan hero absolut."
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          ".scratch/theme-01-espresso-after-hours/index.html"
+        ],
+        "createdAt": "2026-12-07T07:33:18.328Z",
+        "reason": "Codex: Satu temuan tersisa berasal dari wordmark hero aria-hidden yang dekoratif. Kontras navigasi putih diperbaiki dengan latar espresso solid."
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          ".scratch/theme-01-espresso-after-hours/404.html",
+          ".scratch/theme-01-espresso-after-hours/about-us.html",
+          ".scratch/theme-01-espresso-after-hours/beli-prokopi.html",
+          ".scratch/theme-01-espresso-after-hours/contact-us.html",
+          ".scratch/theme-01-espresso-after-hours/faq.html",
+          ".scratch/theme-01-espresso-after-hours/kebijakan-privasi.html"
+        ],
+        "createdAt": "2026-12-07T07:44:07.901Z",
+        "reason": "Codex: Chromium pada 320, 390, 768, dan 1440 px mengukur 13 blok berlatar dengan jarak minimal 20 px horizontal dan 42 px vertikal, serta 3 bagian FAQ dengan jarak minimal 43 px dari garis atas. Pemindai statis melewatkan layout pembungkus .wrap dan padding responsif."
+      },
+      {
+        "rule": "overused-font",
+        "value": "open sans",
+        "files": [
+          ".scratch/theme-01-espresso-after-hours/404.html",
+          ".scratch/theme-01-espresso-after-hours/about-us.html",
+          ".scratch/theme-01-espresso-after-hours/beli-prokopi.html",
+          ".scratch/theme-01-espresso-after-hours/contact-us.html",
+          ".scratch/theme-01-espresso-after-hours/faq.html",
+          ".scratch/theme-01-espresso-after-hours/kebijakan-privasi.html"
+        ],
+        "createdAt": "2026-12-07T07:44:07.986Z",
+        "reason": "Codex: DESIGN.md menetapkan Open Sans untuk isi dan kontrol serta Barlow Condensed untuk judul. Chromium memverifikasi kedua font diterapkan dan Open Sans selaras dengan theme.json Prokopi."
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          ".scratch/theme-01-espresso-after-hours/404.html",
+          ".scratch/theme-01-espresso-after-hours/about-us.html",
+          ".scratch/theme-01-espresso-after-hours/beli-prokopi.html",
+          ".scratch/theme-01-espresso-after-hours/contact-us.html",
+          ".scratch/theme-01-espresso-after-hours/faq.html",
+          ".scratch/theme-01-espresso-after-hours/kebijakan-privasi.html"
+        ],
+        "createdAt": "2026-12-07T07:44:08.067Z",
+        "reason": "Codex: Latar Cream #f5eeea ditetapkan dalam DESIGN.md dan diambil dari token Cream di theme.json Prokopi. Chromium mengonfirmasi warna yang sama pada keenam halaman."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          ".scratch/theme-01-espresso-after-hours/index.html"
+        ],
+        "createdAt": "2026-12-07T07:46:52.266Z",
+        "reason": "Codex: Nilai advisory H2 15,7 px cocok dengan label footer yang sengaja ringkas. Chromium pada 320, 390, 768, dan 1440 px mengukur H2 konten utama 42,4 hingga 82,4 px, dengan teks isi 16 px dan judul hero 33,9 hingga 64,8 px."
+      },
+      {
+        "rule": "overused-font",
+        "value": "open sans",
+        "files": [
+          "wp-content/themes/prokopi/assets/espresso.css"
+        ],
+        "createdAt": "2026-12-07T08:21:56.046Z",
+        "reason": "Codex: DESIGN.md Espresso After Hours dan theme.json Prokopi menetapkan Open Sans yang di-host lokal untuk isi dan kontrol. Judul memakai Barlow Condensed."
+      }
+    ]
+  }
+}

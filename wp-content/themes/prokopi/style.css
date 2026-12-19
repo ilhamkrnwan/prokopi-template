@@ -1,0 +1,192 @@
+/*
+Theme Name: Prokopi
+Description: Tema blok Prokopi untuk WordPress Site Editor.
+Version: 1.2.0
+Text Domain: prokopi
+*/
+
+:root {
+  --prokopi-gutter: clamp(20px, 4vw, 44px);
+  --prokopi-wrap: 1060px;
+  --prokopi-espresso: var(--wp--preset--color--espresso, #380000);
+  --prokopi-ink: var(--wp--preset--color--dark-coffee, #1e0000);
+  --prokopi-coffee: var(--wp--preset--color--coffee, #724123);
+  --prokopi-accent: var(--wp--preset--color--orange, #f97211);
+  --prokopi-light: var(--wp--preset--color--white, #fff);
+  --prokopi-cream: var(--wp--preset--color--cream, #f5eeea);
+}
+
+.wp-site-blocks > *, .prokopi-main > .wp-block-post-content { margin-block: 0; }
+.wp-site-blocks > header { position: sticky; top: var(--wp-admin--admin-bar--height, 0); z-index: 20; }
+.prokopi-header, .prokopi-footer { background: var(--prokopi-espresso); color: var(--prokopi-light); }
+.prokopi-header-inner { width: min(var(--prokopi-wrap), calc(100% - 2 * var(--prokopi-gutter))); margin-inline: auto; min-height: 95px; display: flex; align-items: center; justify-content: space-between; }
+.prokopi-header-brand { line-height: 1; }
+.prokopi-header-brand .wp-block-site-logo img { width: 170px; height: auto; display: block; }
+.prokopi-phone { margin: 0; font-size: 14px; }
+.prokopi-phone a, .prokopi-footer a { color: var(--prokopi-light); }
+.prokopi-phone a { display: inline-flex; align-items: center; min-block-size: 44px; text-decoration: underline; text-underline-offset: .22em; white-space: nowrap; }
+.prokopi-nav { color: var(--prokopi-light); gap: 0; }
+.prokopi-nav .wp-block-navigation__container { gap: 0; }
+.prokopi-nav .wp-block-navigation-item__content { color: inherit; display: flex; align-items: center; min-block-size: 44px; padding: 8px clamp(6px, 1vw, 15px); text-decoration: none; }
+.prokopi-nav .wp-block-navigation-item__content:is(:hover,[aria-current='page']) { background: var(--prokopi-cream); color: var(--prokopi-espresso); }
+.prokopi-nav :is(.wp-block-navigation__responsive-container-open,.wp-block-navigation__responsive-container-close) { background: var(--prokopi-coffee); color: var(--prokopi-light); min-width: 44px; min-height: 44px; justify-content: center; align-items: center; }
+.prokopi-nav .wp-block-navigation__responsive-container.is-menu-open { background: var(--prokopi-espresso) !important; color: var(--prokopi-light) !important; padding: 22px var(--prokopi-gutter); }
+.prokopi-nav .is-menu-open .wp-block-navigation__container { align-items: stretch; width: 100%; }
+.prokopi-nav .is-menu-open .wp-block-navigation-item__content { padding-inline: 14px; font-size: 18px; }
+.prokopi-nav .is-menu-open .wp-block-navigation__responsive-container-content { align-items: stretch; padding-top: 64px; }
+
+.prokopi-main :where(h1,h2,h3,p,figure,ul) { margin-block: 0; }
+.prokopi-main :is(h1,h2,h3,h4), .prokopi-footer h2 { font-family: var(--wp--preset--font-family--heading, 'Source Sans 3', sans-serif); text-wrap: balance; }
+.prokopi-main :is(p,li) { text-wrap: pretty; }
+.prokopi-main :where(p + p, p + ul, ul + p) { margin-top: 12px; }
+.prokopi-main h2 { font-size: clamp(33px, 4.4vw, 58px); }
+.prokopi-main h3 { font-size: clamp(23px, 2.45vw, 34px); }
+.prokopi-main :where(h2,h3) + p { margin-top: 15px; }
+.prokopi-main .wp-block-buttons { margin-top: 28px; }
+.prokopi-main .wp-block-button__link { padding: 13px 25px; border-radius: 999px; background: var(--prokopi-accent); color: var(--prokopi-ink); font-family: var(--wp--preset--font-family--heading); font-size: 17px; font-weight: 800; letter-spacing: .02em; text-align: center; }
+.prokopi-main .wp-block-button__link:hover { background: color-mix(in srgb, var(--prokopi-accent) 78%, var(--prokopi-light)); }
+.prokopi-main :focus-visible, .prokopi-header :focus-visible, .prokopi-footer :focus-visible { outline: 3px solid #ff9d50; outline-offset: 4px; }
+.prokopi-hero.wp-block-cover { padding: clamp(48px, 5.6vw, 80px) var(--prokopi-gutter); min-height: auto; }
+.prokopi-hero > .wp-block-cover__image-background { object-position: left top; }
+.prokopi-hero .wp-block-cover__inner-container { width: 100%; }
+.prokopi-hero-card { width: min(100%, 857px); box-sizing: border-box; margin-inline: auto; padding: clamp(28px, 5.55vw, 80px); border-radius: 18px; color: var(--prokopi-light); background: radial-gradient(var(--prokopi-espresso), var(--prokopi-ink)); }
+.prokopi-hero-card :where(h1,h2,h3,p) { color: inherit; }
+.prokopi-hero-card .prokopi-brand img { width: min(100%, 275px); height: auto; display: block; }
+.prokopi-hero-card h1 { margin-top: 16px; font-size: clamp(48px, 8.33vw, 120px); line-height: .9; font-weight: 900; }
+.prokopi-hero-card h2 { margin-top: 32px; color: #ff8f3f; font-size: clamp(26px, 2.1vw, 30px); font-weight: 900; line-height: 1.1; }
+.prokopi-hero-card > p { margin-top: 20px; font-size: 20px; }
+.prokopi-hero-card .wp-block-buttons { margin-top: 40px; }
+.prokopi-hero-card > .wp-block-buttons .wp-block-button { width: min(300px, 100%); }
+.prokopi-hero-card > .wp-block-buttons .wp-block-button__link { width: 100%; padding: 20px 25px; font: 700 20px/1.1 'Open Sans', sans-serif; box-sizing: border-box; }
+.prokopi-hero-card:not(.is-centered) > :is(h2,p) { margin-inline: 10px; }
+.prokopi-hero-card .prokopi-video { margin-top: 52px; }
+.prokopi-hero-card.is-centered { text-align: center; }
+.prokopi-hero-card.is-centered h1 { font-size: clamp(43px, 6.1vw, 88px); }
+.prokopi-hero-card.is-centered .prokopi-brand img { margin-inline: auto; width: min(57%, 240px); }
+.prokopi-hero-card.is-centered .wp-block-buttons { justify-content: center; }
+.prokopi-hero-card.is-centered h2 { margin-top: 40px; }
+.prokopi-error .prokopi-hero-card h1 { font-size: clamp(37px, 6vw, 66px); }
+.prokopi-error .prokopi-hero-card > p { max-width: 60ch; margin-inline: auto; }
+.prokopi-error .wp-block-buttons { gap: 10px 12px; }
+.prokopi-error .wp-block-button + .wp-block-button .wp-block-button__link { background: transparent; color: var(--prokopi-light); border: 1px solid currentColor; }
+.prokopi-error .wp-block-button + .wp-block-button .wp-block-button__link:hover { background: var(--prokopi-espresso); }
+
+.prokopi-band.wp-block-cover { min-height: 210px; padding: 40px var(--prokopi-gutter); text-align: center; color: #fff; }
+.prokopi-band .wp-block-cover__background { background: linear-gradient(125deg, var(--prokopi-ink), var(--prokopi-espresso)); }
+.prokopi-band h1 { color: #fff; font-size: clamp(41px, 5vw, 65px); }
+.prokopi-band p { color: #fff; margin-bottom: 5px; }
+.prokopi-split.wp-block-cover { padding: clamp(55px, 8vw, 105px) var(--prokopi-gutter); min-height: min(720px, 68vw); }
+.prokopi-split .prokopi-split-inner { max-width: var(--prokopi-wrap); margin-inline: auto; display: grid; grid-template-columns: .9fr 1.5fr; align-items: center; gap: clamp(25px, 6vw, 85px); }
+.prokopi-contact-hero .prokopi-split-inner { grid-template-columns: 1.5fr .9fr; }
+.prokopi-split .prokopi-split-copy { color: #fff; }
+.prokopi-split h1 { color: #fff; font-size: clamp(40px, 4.4vw, 61px); line-height: 1; }
+.prokopi-split p { margin-top: 22px; }
+.prokopi-split .prokopi-video { transform: rotate(-12deg); border-radius: 15px; }
+.prokopi-split .wp-block-button__link { background: #fff; color: #884113; }
+
+.prokopi-section { padding: clamp(48px, 7vw, 100px) var(--prokopi-gutter); }
+.prokopi-section > .prokopi-inner { max-width: var(--prokopi-wrap); margin-inline: auto; }
+.prokopi-section .prokopi-intro { text-align: center; max-width: 740px; margin: 0 auto 42px; }
+.prokopi-section.is-pale { background: #eee; }
+.prokopi-section.is-dark { background: #1e0b08; color: #fff; }
+.prokopi-section.is-brown { background: #874820; color: #fff; }
+.prokopi-section.is-dark :where(h2,h3), .prokopi-section.is-brown :where(h2,h3) { color: inherit; }
+.prokopi-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.prokopi-grid.is-three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.prokopi-grid.is-four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.prokopi-card { background: #724123; color: #fff; border-radius: 14px; padding: clamp(24px, 3.5vw, 52px); }
+.prokopi-card:nth-child(4n + 2), .prokopi-card:nth-child(4n + 3) { background: #815d47; }
+.prokopi-card > h3 { color: #fff; }
+.prokopi-card img { border-radius: 9px; display: block; width: 100%; height: auto; margin-bottom: 19px; }
+.prokopi-benefit { min-height: 250px; display: flex; flex-direction: column; justify-content: center; }
+.prokopi-benefit .prokopi-number { margin: 0 0 16px; font-family: var(--wp--preset--font-family--heading); color: #fff; opacity: .8; font-size: 32px; font-weight: 800; }
+.prokopi-trial.wp-block-cover { padding: clamp(48px, 9vw, 130px) var(--prokopi-gutter); min-height: 535px; color: #fff; }
+.prokopi-trial .prokopi-trial-copy { max-width: 560px; padding: clamp(20px, 3.5vw, 38px); border-radius: 14px; background: var(--prokopi-ink); margin-inline: max(0px, calc((100vw - 1060px) / 2 - var(--prokopi-gutter))) auto; }
+.prokopi-trial h2, .prokopi-trial p { color: #fff; }
+.prokopi-product-grid { width: min(100%, 900px); margin: 0 auto; }
+.prokopi-product-grid.is-three { width: min(100%, var(--prokopi-wrap)); }
+.prokopi-product { border-radius: 12px; overflow: hidden; background: #724123; color: #fff; text-align: center; display: flex; flex-direction: column; }
+.prokopi-product h3 { color: var(--prokopi-light); background: var(--prokopi-espresso); padding: 20px 16px; }
+.prokopi-product figure img { width: 100%; height: auto; display: block; aspect-ratio: 1; object-fit: cover; }
+.prokopi-product .prokopi-price { background: var(--prokopi-accent); color: var(--prokopi-ink); padding: 15px 12px; font: 800 clamp(28px, 3.2vw, 46px)/1.2 var(--wp--preset--font-family--heading); }
+.prokopi-product .prokopi-product-copy { background: #111; padding: 26px; flex: 1; text-align: left; }
+.prokopi-product .wp-block-buttons { background: var(--prokopi-ink); margin-top: 0; padding: 24px; justify-content: center; }
+.prokopi-summary { max-width: 42ch; margin-inline: auto; }
+.prokopi-quick-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 14px; margin: 20px 0 28px; }
+.prokopi-quick-links p { margin: 0; }
+.prokopi-quick-links a { display: inline-flex; align-items: center; min-block-size: 44px; padding: 0 12px; border: 1px solid currentColor; border-radius: 7px; }
+.prokopi-hero-card .prokopi-quick-links a { color: var(--prokopi-light); }
+.prokopi-marketplace a { color: var(--prokopi-light); text-underline-offset: .2em; }
+.prokopi-hero-card .prokopi-marketplace, .prokopi-product-grid + .prokopi-package-notes { margin-top: 22px; }
+.prokopi-package-notes { font-weight: 600; text-align: center; }
+.prokopi-section[id], .prokopi-faq-group[id], .prokopi-product[id] { scroll-margin-block-start: 110px; }
+.prokopi-policy-note { padding: 15px 20px; margin-bottom: 24px; background: var(--prokopi-cream); border-radius: 8px; }
+.prokopi-policy-note p + p { margin-top: 6px; }
+.prokopi-article { margin-inline: auto; max-width: 690px; padding: clamp(32px, 4vw, 55px) var(--prokopi-gutter) 70px; box-sizing: content-box; }
+.prokopi-article h2 { margin: 28px 0 14px; font-size: clamp(24px, 3vw, 35px); }
+.prokopi-faq-group h2 { text-align: center; border-bottom: 1px solid #e6e1de; padding-bottom: 11px; margin-bottom: 18px; }
+.prokopi-main .wp-block-details { background: #f5f4f4; margin: 8px 0; border-radius: 4px; padding: 0 16px; }
+.prokopi-main .wp-block-details summary { cursor: pointer; padding-block: 12px; }
+.prokopi-main .wp-block-details[open] { padding-bottom: 14px; }
+.prokopi-faq-cta { text-align: center; padding: 55px var(--prokopi-gutter); background: #f4eae3; }
+.prokopi-faq-cta .wp-block-buttons { justify-content: center; }
+.prokopi-logos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: center; gap: 26px; }
+.prokopi-logos img { width: 100%; height: 80px; object-fit: contain; }
+.prokopi-gallery-item h3 { margin-top: 12px; }
+.prokopi-contact-location { align-items: center; }
+.prokopi-map { position: relative; min-height: 315px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 24px; background: #f4eae3; text-align: center; overflow: hidden; }
+.prokopi-map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.prokopi-video { position: relative; display: grid; align-items: center; aspect-ratio: 16/9; background: #1e0000; overflow: hidden; }
+.prokopi-video.is-square { aspect-ratio: 1; }
+.prokopi-gallery-feature { max-width: 720px; margin: 0 auto 26px; }
+.prokopi-intro + .prokopi-video { max-width: 720px; margin-inline: auto; }
+.prokopi-video .wp-block-image, .prokopi-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; margin: 0; }
+.prokopi-video img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.prokopi-main .prokopi-video .wp-block-buttons { position: relative; margin: 0; justify-content: center; }
+.prokopi-main .prokopi-video .wp-block-button__link { min-width: 0; padding: 7px 17px; background: #bb200d; color: #fff; font-size: 14px; }
+.prokopi-main .prokopi-video .wp-block-button__link:hover { background: #8e190a; }
+.prokopi-video > [hidden], .prokopi-map > [hidden] { display: none; }
+.prokopi-video.is-embedded, .prokopi-map.is-embedded { display: block; aspect-ratio: auto; padding: 0; }
+.prokopi-split .prokopi-video.is-embedded { transform: none; }
+.prokopi-embed-frame { position: relative; aspect-ratio: 16/9; background: var(--prokopi-ink); }
+.prokopi-map .prokopi-embed-frame { min-height: 220px; }
+.prokopi-embed-actions { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 4px 16px; padding: 10px 14px; background: var(--prokopi-cream); color: var(--prokopi-ink); }
+.prokopi-embed-actions :is(button,a) { min-height: 44px; display: inline-flex; align-items: center; color: var(--prokopi-ink); font: inherit; }
+.prokopi-embed-actions button { padding: 0 12px; background: transparent; border: 1px solid currentColor; border-radius: 6px; cursor: pointer; }
+.prokopi-embed-status { width: 100%; text-align: center; font-size: 14px; }
+.prokopi-footer { padding: 55px var(--prokopi-gutter) 24px; }
+.prokopi-footer-grid, .prokopi-footer-base { max-width: var(--prokopi-wrap); margin-inline: auto; }
+.prokopi-footer-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 28px; }
+.prokopi-footer-grid h2 { color: #fff; margin: 0 0 13px; font-size: 23px; }
+.prokopi-footer-grid p { margin: 0 0 7px; }
+.prokopi-footer-base { border-top: 1px solid #805454; margin-top: 35px; padding-block: 20px; font-size: 13px; }
+.prokopi-footer-nav .wp-block-navigation__container { gap: 6px; }
+.prokopi-footer-nav .wp-block-navigation-item__content { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
+
+@media (max-width: 780px) {
+  .prokopi-header-inner { min-height: 82px; padding-inline-start: 12px; box-sizing: border-box; }
+  .prokopi-header-brand .wp-block-site-logo img { width: 105px; }
+  .prokopi-phone { font-size: 11px; }
+  .prokopi-hero-card { text-align: center; padding: 45px clamp(18px, 8.7vw, 42px); }
+  .prokopi-hero-card .prokopi-brand img { width: min(60%, 140px); margin-inline: auto; }
+  .prokopi-hero-card h1 { margin-top: 16px; font-size: clamp(40px, 12.2vw, 65px); line-height: .97; }
+  .prokopi-hero-card.is-centered h1 { font-size: clamp(40px, 10vw, 65px); }
+  .prokopi-hero-card h2 { margin-top: 25px; }
+  .prokopi-hero-card > p { font-size: 16px; }
+  .prokopi-hero-card .wp-block-buttons { justify-content: center; }
+  .prokopi-hero-card > .wp-block-buttons .wp-block-button { width: min(250px, 100%); }
+  .prokopi-hero-card > .wp-block-buttons .wp-block-button__link { font-size: 16px; padding: 15px 18px; }
+  .prokopi-hero-card:not(.is-centered) > :is(h2,p) { margin-inline: 0; }
+  .prokopi-split .prokopi-split-inner { grid-template-columns: 1fr; }
+  .prokopi-split .prokopi-video { width: min(80%, 345px); margin: 15px auto; }
+  .prokopi-grid.is-four, .prokopi-grid.is-three, .prokopi-logos, .prokopi-footer-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+
+@media (max-width: 520px) {
+  .prokopi-grid, .prokopi-grid.is-three, .prokopi-grid.is-four { grid-template-columns: 1fr; }
+  .prokopi-benefit { min-height: auto; }
+  .prokopi-trial.wp-block-cover { min-height: 455px; }
+  .prokopi-band.wp-block-cover { min-height: 170px; }
+  .prokopi-article .prokopi-quick-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .prokopi-article .prokopi-quick-links a { width: 100%; box-sizing: border-box; justify-content: center; text-align: center; }
+}

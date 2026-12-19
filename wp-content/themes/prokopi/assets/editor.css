@@ -1,0 +1,44 @@
+/* Keep the layer and carousel blocks selectable in the editor canvas. */
+.pk-home .hero { position: relative; min-height: auto; padding: 24px; }
+.pk-home .hero-scene {
+  position: relative;
+  z-index: auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  pointer-events: auto;
+}
+.pk-home .hero-scene::after { content: none; }
+.pk-home .hero-layer { position: relative; inset: auto; width: auto; max-height: none; }
+.pk-home .hero-layer img { height: auto; max-height: 230px; object-fit: contain; }
+.pk-home .hero-wordmark { font-size: 2rem; }
+.pk-home .hero-inner { min-height: auto; padding-block: 32px; }
+.pk-home .layer-pack .layer-object::before { content: none; }
+.pk-home .hero-grade { display: none; }
+.pk-home :is(.gallery, .bento-grid), .pk-page .benefit-grid {
+  overflow: visible;
+  grid-auto-flow: row;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  list-style: none;
+}
+.pk-home .bento-grid > .bento-card { grid-column: auto; }
+.pk-home .btag { transform: none; }
+.pk-home .solution-stage { min-height: auto; margin-top: 18px; }
+.pk-home .solution-orbit { height: auto; }
+.pk-home .solution-orbit :is(.solution-ring, .solution-oval, .solution-pack) { position: static; inset: auto; transform: none; }
+.pk-home .solution-copy { z-index: auto; }
+.pk-home .solution-callouts { position: static; display: flex; flex-wrap: wrap; pointer-events: auto; gap: 10px; }
+.pk-home .solution-pill { position: static; }
+.pk-home .bento-highlight img { position: relative; inset: auto; object-fit: contain; }
+.pk-home .bento-highlight::after { pointer-events: none; }
+.pk-home .video-frame, .pk-page .video-frame { min-height: 120px; }
+.pk-home .video-frame img, .pk-page .video-frame img { object-fit: contain; }
+.wp-block-button.pk-cta .wp-block-button__link { border-radius: 999px; }
+.wp-block-button.pk-cta.text-link .wp-block-button__link { color: currentColor; background: transparent; text-decoration: underline; }
+.pk-header { position: relative; background: var(--ink); }
+.pk-primary-nav { grid-area: 1 / 1; }
+:is(.pk-buy, .pk-about) .buy-hero-photo { position: relative; inset: auto; z-index: auto; width: 100%; height: auto; }
+.pk-buy .buy-hero-photo::after { content: none; }
+.pk-buy .buy-hero-photo img { max-height: 320px; object-fit: contain; }
+:is(.pk-buy, .pk-about) .page-copy { width: 100%; }
+.pk-page .guide-index { position: static; }

@@ -1,0 +1,285 @@
+/* Product, partnership and reading pages share the storefront masthead. */
+.pk-guide { background: var(--paper); }
+.pk-guide .pk-page {
+  --guide-space: clamp(48px, 6vw, 88px);
+  --header-space: 76px;
+  --guide-hero-space: clamp(44px, 5vw, 72px);
+}
+.pk-guide .page-intro {
+  padding-block: calc(var(--header-space) + var(--guide-hero-space)) var(--guide-hero-space);
+  background: linear-gradient(90deg, #160402 0%, #160402ed 38%, #16040255 90%),
+              url("hero/01-bar.webp") center 54% / cover;
+}
+.pk-guide .page-intro h1 {
+  max-width: none;
+  margin: 0;
+  font-size: clamp(3rem, 6.35vw, 6rem);
+  line-height: .97;
+}
+.pk-guide .page-intro h1 em { color: var(--orange); font-style: normal; }
+.pk-guide .page-lead {
+  max-width: 52ch;
+  margin-top: 18px;
+  color: var(--copper);
+  font-size: clamp(1rem, 1.4vw, 1.15rem);
+  line-height: 1.58;
+}
+.pk-guide .page-lead strong { color: var(--paper); }
+.pk-guide .page-section { padding-block: var(--guide-space); }
+.pk-guide .page-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  max-width: 32rem;
+  gap: 10px;
+}
+.pk-guide .button, body:has(.pk-guide) .pk-footer .footer-pill {
+  min-height: var(--action-height);
+  max-width: 100%;
+  padding: 10px 16px;
+  gap: 12px;
+  border-radius: var(--action-radius);
+  font: var(--action-font);
+}
+.pk-guide .button .arrow, body:has(.pk-guide) .pk-footer .footer-pill .arrow {
+  width: 1.125rem;
+  margin-inline-start: auto;
+}
+.pk-guide .page-actions .button { width: 100%; }
+.pk-guide .page-intro .button-outline { background: #24100aa8; }
+.pk-guide .page-intro .button-outline:hover { background: var(--coffee); }
+.pk-guide .page-dark { padding-block: var(--guide-space); background: var(--espresso); }
+.pk-guide .support h2 { font-size: clamp(2.4rem, 4.6vw, 4.3rem); }
+.pk-guide .support p { color: #ffede1; }
+body:has(.pk-guide) .video-modal-close { width: var(--control-size); height: var(--control-size); }
+body:has(.pk-guide) .pk-footer a[aria-current] { text-decoration: underline; text-underline-offset: 5px; }
+body:has(.pk-guide) .pk-footer .footer-pill-btn { display: contents; color: inherit; }
+body:has(.pk-guide) .wp-site-blocks .pk-footer { padding-bottom: max(30px, env(safe-area-inset-bottom)); }
+
+/* Packaging is visible at the point where the visitor chooses a size. */
+.pk-guide :is(.pk-buy, .pk-about) .page-intro {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: center;
+  min-height: clamp(520px, 46vw, 760px);
+  overflow: clip;
+  background: var(--ink);
+}
+:is(.pk-buy, .pk-about) .buy-hero-photo {
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 0 auto;
+  width: 54%;
+  margin: 0;
+}
+.buy-hero-photo img { height: 100%; object-fit: cover; }
+.buy-hero-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, var(--ink), transparent 32%),
+              linear-gradient(180deg, #160402db, transparent 27%);
+}
+:is(.pk-buy, .pk-about) .page-copy { width: 49%; }
+:is(.pk-buy, .pk-about) .page-lead { max-width: 45ch; }
+.pk-buy .buy-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(24px, 4vw, 64px); }
+.pk-buy .buy-option {
+  display: grid;
+  grid-template-columns: 39% 1fr;
+  align-items: center;
+  gap: clamp(16px, 1.8vw, 28px);
+}
+.pk-buy :is(.buy-photo,.buy-use-photo) { margin: 0; }
+.pk-buy :is(.buy-photo,.buy-use-photo) img { border-radius: var(--radius); }
+.buy-photo img { aspect-ratio: 4/5; object-fit: cover; }
+.buy-option-copy { display: flex; flex-direction: column; align-items: start; gap: 10px; }
+.buy-option-copy h3 { font-size: clamp(1.8rem, 2.25vw, 2.25rem); }
+.buy-option-copy .buy-price { font: 800 clamp(2rem, 2.8vw, 2.7rem)/1 var(--display); color: #ad4100; }
+.buy-option-copy .buy-cost { color: var(--coffee); font-size: .93rem; }
+.buy-option-copy .button { margin-top: 6px; width: 100%; }
+.pk-buy .buy-saving { margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--edge); color: var(--coffee); }
+.pk-buy .page-paper { background: var(--cream); }
+.pk-buy .buy-steps { padding-left: 1.3rem; margin: 24px 0 0; }
+.buy-steps li { padding-inline-start: 6px; }
+.buy-steps li + li { margin-top: 12px; }
+.buy-steps li::marker { font-weight: 800; color: var(--coffee); }
+.pk-buy .page-split-copy .button { margin-top: 22px; }
+
+/* Company information and contact routes. */
+.pk-about .page-intro h1 em { display: block; }
+.pk-about .page-split-copy > .button { margin-top: 24px; }
+.info-location { background: var(--cream); }
+.pk-page .info-photo { margin: 0; }
+.info-photo img { aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); }
+.pk-contact .contact-hours { margin-top: 14px; color: var(--copper); font-size: .9rem; }
+.pk-contact .contact-directory {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.1fr);
+  gap: clamp(24px, 5vw, 72px);
+  align-items: start;
+}
+.contact-topic {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 14rem;
+  gap: clamp(24px, 3.5vw, 60px);
+  align-items: center;
+  padding-block: 26px;
+  border-top: 1px solid var(--edge);
+}
+.contact-topic:last-child { border-bottom: 1px solid var(--edge); }
+.contact-topic h3 { font-size: clamp(1.65rem, 2.3vw, 2.2rem); }
+.contact-topic p { margin-top: 8px; color: var(--coffee); }
+.contact-topic .button { width: 100%; }
+.pk-contact .info-location .page-actions { max-width: 33rem; }
+
+/* A compact masthead keeps the first answer or clause close to the top. */
+.pk-guide .guide-masthead { --guide-hero-space: clamp(32px, 3.6vw, 54px); }
+.pk-guide .guide-masthead h1 { font-size: clamp(2.75rem, 5.6vw, 5.3rem); }
+.pk-guide .guide-masthead .page-lead { max-width: min(61ch, 66%); margin-top: 12px; }
+.pk-guide .guide-layout {
+  padding-block: clamp(40px, 5vw, 72px) var(--guide-space);
+  display: grid;
+  grid-template-columns: minmax(230px, 26%) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(48px, 7vw, 108px);
+}
+.guide-index { position: sticky; top: calc(96px + var(--wp-admin--admin-bar--height, 0px)); }
+.guide-index-label { font: 800 1.65rem/1.1 var(--display); }
+.guide-links { padding: 0; list-style: none; margin: 16px 0 0; }
+.guide-links li { border-bottom: 1px solid var(--edge); }
+.guide-links a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 52px;
+  padding: 10px 4px;
+  text-decoration: none;
+  font-weight: 650;
+  font-size: .95rem;
+}
+.guide-links a::after, .guide-toggle::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg);
+}
+.guide-links a:is(:hover,[aria-current]) { color: #a53f00; text-decoration: underline; }
+.pk-guide .guide-body h2 {
+  max-width: 34ch;
+  font-size: clamp(1.9rem, 3.1vw, 2.9rem);
+  line-height: 1.08;
+  text-transform: none;
+  text-wrap: pretty;
+}
+.pk-document .guide-body { max-width: 72ch; }
+.document-part p { margin-top: 16px; line-height: 1.8; overflow-wrap: anywhere; }
+.document-part + .document-part { margin-top: 32px; border-top: 1px solid var(--edge); padding-top: 32px; }
+.pk-guide .document-links { margin-top: 36px; gap: 12px; }
+.pk-guide .guide-body p a { color: var(--coffee); font-weight: 700; }
+.pk-guide .guide-body :is(.faq-grid, .document-part):focus { outline: none; }
+.pk-guide .guide-body :is(.faq-grid, .document-part):focus-visible h2 { text-decoration: underline; text-decoration-color: var(--orange); text-underline-offset: 5px; }
+.guide-search { position: relative; max-width: min(100%, 36rem); margin-top: 22px; }
+.guide-search input {
+  display: block;
+  width: 100%;
+  height: 54px;
+  padding: 0 18px 0 52px;
+  background: var(--paper);
+  color: var(--ink);
+  font: 500 1rem var(--body);
+  border: 1px solid transparent;
+  border-radius: 999px;
+}
+.guide-search input::placeholder { color: var(--coffee); }
+.guide-search::before, .guide-search::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+}
+.guide-search::before { left: 20px; top: 17px; width: 16px; height: 16px; border: 2px solid var(--ink); border-radius: 50%; }
+.guide-search::after { left: 33px; top: 33px; width: 8px; height: 2px; background: var(--ink); transform: rotate(45deg); }
+.pk-help .faq-grid { display: block; }
+.pk-help .faq-items { margin-top: 18px; }
+.pk-help .faq-grid + .faq-grid { margin-top: 40px; }
+.pk-help .faq-items summary { padding: 16px 4px; }
+.pk-help .faq-items summary:hover { color: var(--coffee); }
+.pk-help .faq-items details[open] summary { color: #a53f00; }
+.pk-help .faq-items p { max-width: 72ch; }
+.pk-help .faq-items details[open] { background: var(--cream); padding-inline: 14px; }
+.guide-result:not(:empty) { margin-bottom: 20px; color: var(--coffee); font-weight: 650; }
+.pk-guide [hidden] { display: none; }
+.guide-toggle { display: none; }
+
+@media (max-width: 1140px) {
+  .pk-buy .buy-option { grid-template-columns: 1fr; align-content: start; }
+  .buy-photo img { aspect-ratio: 1.1; }
+  .buy-option-copy { height: 100%; }
+  .buy-option-copy .button { margin-top: auto; }
+}
+@media (max-width: 900px) {
+  .pk-contact .contact-directory { grid-template-columns: 1fr; }
+  .pk-guide .pk-page { --header-space: 68px; }
+  .pk-guide .page-intro { background-position: 60% center; }
+  .pk-guide .guide-masthead .page-lead { max-width: 52ch; }
+  .pk-guide .guide-layout { grid-template-columns: minmax(0,1fr); gap: 26px; padding-top: 24px; }
+  .guide-index { position: static; }
+  .guide-index:has(.guide-toggle) .guide-index-label { display: none; }
+  .guide-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 48px;
+    border: 1px solid var(--edge);
+    background: var(--cream);
+    border-radius: 12px;
+    padding: 10px 18px;
+    font: var(--action-font);
+    color: var(--ink);
+  }
+  .guide-toggle::after { transform: rotate(45deg); }
+  .guide-toggle[aria-expanded="true"]::after { transform: rotate(225deg); }
+  .guide-toggle[aria-expanded="false"] + .guide-links { display: none; }
+  .pk-guide .guide-body h2 { font-size: clamp(1.85rem, 6.5vw, 2.35rem); }
+}
+@media (max-width: 800px) {
+  .pk-about .page-intro h1 em { display: inline; }
+  .pk-guide .pk-about .page-intro h1 { font-size: clamp(2.15rem, 9.7vw, 4.5rem); }
+  .pk-guide :is(.about-story, .info-location .page-split) { grid-template-columns: minmax(0, 1fr); }
+  .pk-about .info-location .page-split-copy { grid-row: 1; }
+  .pk-guide :is(.pk-buy, .pk-about) .page-intro {
+    --photo-height: clamp(290px, 89vw, 500px);
+    min-height: 0;
+    padding-block: calc(var(--photo-height) - 16px) 36px;
+  }
+  :is(.pk-buy, .pk-about) .buy-hero-photo { width: 100%; height: var(--photo-height); }
+  .buy-hero-photo img { object-position: center 28%; }
+  .buy-hero-photo::after { background: linear-gradient(180deg, #160402db, transparent 32% 68%, var(--ink)); }
+  :is(.pk-buy, .pk-about) .page-copy { width: 100%; }
+  .pk-buy .page-split-copy { grid-row: 1; }
+  .pk-buy .page-split { grid-template-columns: minmax(0, 1fr); }
+  .pk-guide .page-intro h1 { font-size: clamp(2.4rem, 10.6vw, 4.5rem); }
+  .pk-guide .page-lead { font-size: .96rem; margin-top: 14px; }
+  .pk-guide .page-actions { margin-top: 18px; }
+  .pk-guide .guide-masthead { --guide-hero-space: 28px; background-image: linear-gradient(90deg, #160402f7, #160402a8), url("hero/01-bar.webp"); }
+  .pk-guide .guide-masthead h1 { font-size: clamp(2.25rem, 10vw, 4.5rem); }
+  .guide-search { margin-top: 16px; }
+  .guide-search input { font-size: 1rem; }
+}
+@media (max-width: 680px) {
+  .contact-topic { grid-template-columns: minmax(0, 1fr); gap: 16px; padding-block: 22px; }
+  .pk-contact .contact-hours { font-size: .84rem; }
+  .pk-buy .buy-options { grid-template-columns: 1fr; gap: 32px; }
+  .pk-buy .buy-option + .buy-option { border-top: 1px solid var(--edge); padding-top: 32px; }
+  .pk-guide .button { width: 100%; }
+  .pk-guide .page-actions { grid-template-columns: 1fr; max-width: none; }
+  .pk-guide .document-links { flex-direction: column; }
+  .pk-guide .support { gap: 18px; }
+  .pk-help .faq-items { margin-top: 14px; }
+  .pk-help .faq-items summary { font-size: .97rem; gap: 18px; }
+  .pk-help .faq-grid + .faq-grid { margin-top: 30px; }
+}
