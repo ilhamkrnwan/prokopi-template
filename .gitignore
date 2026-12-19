@@ -31,7 +31,6 @@ wp-content/themes/*
 
 # Exclude hal yang tidak perlu di-commit
 **/node_modules/
-**/vendor/
 **/*.log
 **/.DS_Store
 **/Thumbs.db
